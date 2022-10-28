@@ -7,4 +7,5 @@ Esta primera práctica esta enfocada a aprender el funcionamiento y las distinta
 
 ### 1.2 PWM e instalación del LED
 En esta parte hemos empezado a trastear con la placa y hemos aprendido a conectar y controlar un LED
-https://user-images.githubusercontent.com/92941378/198704813-115b3508-3d5a-41f0-8475-ce3034493aee.mp4
+
+VIDEO DEL FUNCIONAMIENTO DEL LED: (https://user-images.githubusercontent.com/92941378/198704813-115b3508-3d5a-41f0-8475-ce3034493aee.mp4)
