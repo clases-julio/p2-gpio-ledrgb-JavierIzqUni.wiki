@@ -10,4 +10,5 @@ En esta parte hemos empezado a trastear con la placa y hemos aprendido a conecta
 
 Tras leernos como funcionaba PWM instalamos el LED de esta manera
 
+
 VIDEO DEL FUNCIONAMIENTO DEL LED: (https://user-images.githubusercontent.com/92941378/198704813-115b3508-3d5a-41f0-8475-ce3034493aee.mp4)
