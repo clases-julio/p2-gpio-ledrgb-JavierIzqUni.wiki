@@ -12,4 +12,28 @@ Tras leernos como funcionaba PWM instalamos el LED de esta manera
 
 ![image](https://user-images.githubusercontent.com/92941378/198710091-433378fd-332c-47d8-88c7-2b50e1507b05.png)
 
+Después de conectar correctamente el LED, nos pusimos a toquetear el código de dicho LED cambiando valores para poder ver los cambios que debería hacer el LED, sin embargo debido a las resistencias tan grandes que se nos han proporcionado, no se pueden ver las modificaciones ya que el LED emite una luz y brillo constantes e invariables.
+
+```c++
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BOARD)
+
+GPIO.setup(11,GPIO.OUT)
+
+pwm = GPIO.PWM(11,100)
+
+pwm.start(50)
+
+pwm.ChangeDutyCycle(100)
+
+pwm.ChangeFrequency(1000)
+
+input("Ejecutando hasta pulsar una tecla...")
+
+pwm.stop()
+
+GPIO.cleanup()
+```
+
 VIDEO DEL FUNCIONAMIENTO DEL LED: (https://user-images.githubusercontent.com/92941378/198704813-115b3508-3d5a-41f0-8475-ce3034493aee.mp4)
