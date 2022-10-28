@@ -6,6 +6,8 @@ Esta primera práctica esta enfocada a aprender el funcionamiento y las distinta
 ![image](https://user-images.githubusercontent.com/92941378/198701869-da86b2e9-3cc0-4fb7-9326-a83876dc8ab3.png)
 
 ### 1.2 PWM e instalación del LED
-En esta parte hemos empezado a trastear con la placa y hemos aprendido a conectar y controlar un LED
+En esta parte hemos empezado a trastear con la placa y hemos aprendido a conectar y controlar un LED. Al ser digitales los GPIO, solo nos permitirá encenderlo y apagarlo, por tanto para controlar el brillo, hemos utilizado PWM (pulse with modulation). Sin embargo en nuestro caso en particular debido al material que se nos han facilitado, nuestro LED no podia ser modificado en ningún sentido, ni la intensidad del brillo ni la frecuencia del LED podían ser modificadas.
+
+Tras leernos como funcionaba PWM instalamos el LED de esta manera
 
 VIDEO DEL FUNCIONAMIENTO DEL LED: (https://user-images.githubusercontent.com/92941378/198704813-115b3508-3d5a-41f0-8475-ce3034493aee.mp4)
